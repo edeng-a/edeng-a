@@ -6,6 +6,7 @@
 Building AI tools for engineers with Grok (CAD agents, engineering automation)**
 
 <a href="https://github.com/edeng-a"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-edeng--a-181717?logo=github&logoColor=white"></a>
+<a href="https://x.com/JJK250547171690"><img alt="X @JJK250547171690" src="https://img.shields.io/badge/X-@JJK250547171690-000000?logo=x&logoColor=white"></a>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
 <img alt="CadQuery" src="https://img.shields.io/badge/CadQuery-BRep-4C6EF5">
 <img alt="Grok" src="https://img.shields.io/badge/Grok-xAI-000000">
@@ -55,14 +56,13 @@ text / sketch  →  Grok writes CadQuery  →  runs locally  →  traceback  →
 
 `Python` · `CadQuery` · `Streamlit` · `xAI Grok API` · `trimesh` · `Plotly` · `Git` · `SOLIDWORKS`
 
-[**GitHub**](https://github.com/edeng-a)
+[**GitHub**](https://github.com/edeng-a) · [**X**](https://x.com/JJK250547171690)
 
 </div>
 
 <!--
-  Still to add once they exist:
-  · X (Twitter) link  → paste the profile URL on the links line above
-  · YouTube link      → same, when the channel is live
+  Still to add once it exists:
+  · YouTube link  → same, when the channel is live
 -->
 
 ---
